@@ -6,7 +6,7 @@
 
 A real-time game agent powered by **MOSS-ZETA-preview**, combining visual control, adaptive reasoning and persistent memory in GTA V.
 
-[中文](README.zh-CN.md) · [Project page](https://openmoss.ai/MOSS-ZETA/) · [Method](#method) · [Get started](#get-started) · [Inference infrastructure](infra/)
+[Paper](https://arxiv.org/abs/2611.36517) ·  [中文](README.zh-CN.md) · [Project page](https://openmoss.ai/MOSS-ZETA/) · [Method](#method) · [Get started](#get-started) · [Inference infrastructure](infra/) 
 
 </div>
 
