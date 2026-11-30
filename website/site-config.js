@@ -2,5 +2,5 @@
 // All page content and local resource links work without these values.
 window.ZETA_CONFIG = {
   repositoryUrl: "https://github.com/OpenMOSS/MOSS-ZETA",
-  paperUrl: ""
+  paperUrl: "https://arxiv.org/abs/2611.36517"
 };
