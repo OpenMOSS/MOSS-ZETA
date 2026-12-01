@@ -47,7 +47,7 @@
     "stateEffectLabel": "STATE EFFECT",
     "exampleNote": "Illustrative responses for continuation, local updates and Brain calls.",
     "backTop": "Back to top",
-    "projectSubtitle": "Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+    "projectSubtitle": "A Real-Time Agent for Frontier AAA Games",
     "projectSummary": "Powered by MOSS-ZETA-preview, ZETA connects real-time visual control, selective reasoning and persistent memory to pursue long-horizon tasks in GTA V.",
     "projectCode": "Code on GitHub",
     "projectDemos": "Gameplay demos",
